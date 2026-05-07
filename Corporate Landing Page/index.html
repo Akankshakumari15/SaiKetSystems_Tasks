@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Solutions | Innovating for Tomorrow</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">NEXUS SOLUTIONS</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Transforming Business Through Innovation</h1>
+        <p>We provide world-class consulting, technology services, and digital transformation for global enterprises.</p>
+        <button class="cta-btn" onclick="document.getElementById('contact').scrollIntoView()">Start Your Journey</button>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="section-title">Our Expertise</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Digital Strategy</h3>
+                <p>Developing long-term roadmaps to help your business navigate the modern digital economy.</p>
+            </div>
+            <div class="service-card">
+                <h3>Cloud Migration</h3>
+                <p>Efficiently moving your local infrastructure to secure, scalable cloud environments.</p>
+            </div>
+            <div class="service-card">
+                <h3>AI & Data</h3>
+                <p>Harnessing machine learning to turn your raw data into actionable business intelligence.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <h2 style="text-align: center; margin-bottom: 30px;">Get In Touch</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" required placeholder="john@company.com">
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea id="message" rows="5" required placeholder="How can we help?"></textarea>
+                </div>
+                <button type="submit" class="cta-btn" style="width: 100%;">Send Inquiry</button>
+            </form>
+            <div id="form-status"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Nexus Solutions Inc. | Built for Internship Portfolio</p>
+    </footer>
+
+    <script src="script.js">
+       
+    </script>
+</body>
+</html>
